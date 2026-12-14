@@ -6,14 +6,14 @@ plugins {
     id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
     kotlin("plugin.jpa") version "2.4.21"
-    id ("com.github.ben-manes.versions") version "0.54.0"
+    id ("io.github.ben-manes.versions") version "0.67.0"
     id ("org.ec4j.editorconfig") version "0.1.0"
 }
 
 group = "com.glinboy.test"
 version = "0.0.1-SNAPSHOT"
 
-val springDocVersion = "3.0.3"
+val springDocVersion = "3.3.0"
 
 java {
     toolchain {
